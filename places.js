@@ -28,5 +28,9 @@ window.PLACES = [
   { id: 'asan', name: '아산', sub: '충청남도 아산 · 온양온천 · 현충사', icon: '♨️', color: '#2f5d7a',
     path: 'places/asan/index.html', ready: true,
     stories: ['asan', 'asan-oncheon', 'asan-hyeonchung', 'asan-chat', 'asan-maeng', 'asan-oeam', 'asan-dolgil'],
-    geo: [[36.8113, 127.0323, 600], [36.7833, 126.9995, 400], [36.7465, 127.0421, 400], [36.7300, 127.0165, 600], [36.8574, 127.0118, 300]] }
+    geo: [[36.8113, 127.0323, 600], [36.7833, 126.9995, 400], [36.7465, 127.0421, 400], [36.7300, 127.0165, 600], [36.8574, 127.0118, 300]] },
+  { id: 'hongseong', name: '홍성', sub: '충청남도 홍성 · 홍주읍성 · 인물의 고장', icon: '🏯', color: '#8a3a4a',
+    path: 'places/hongseong/index.html', ready: true,
+    stories: ['hongseong', 'hongseong-eupseong', 'hongseong-sammun', 'hongseong-hangeul', 'hongseong-chat', 'hongseong-jwajin', 'hongseong-manhae'],
+    geo: [[36.6021, 126.6636, 600], [36.5995, 126.6811, 300], [36.6453, 126.7304, 400], [36.5976, 126.5469, 500], [36.5622, 126.5529, 400]] }
 ];

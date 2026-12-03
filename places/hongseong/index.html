@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko" data-place="hongseong">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>홍성 · 문화탐방</title>
+<link rel="stylesheet" href="../../common/tour.css?v=11">
+<script src="../../common/pwa.js?v=11"></script>
+</head>
+<body style="--main:#8a3a4a">
+<div class="hub">
+  <header class="hub-head">
+    <a class="btn small back" href="../../index.html">🏠 대문</a>
+    <h1>홍성</h1>
+    <p class="lead">천년 고을 홍주에서 성삼문, 한용운, 김좌진을 만나요!</p>
+  </header>
+  <section id="stamp"></section>
+  <section class="card mine" id="mine"></section>
+  <main class="items" id="cards"></main>
+</div>
+<p class="toast" id="toast" hidden></p>
+<script src="../../places.js?v=11"></script>
+<script src="stories.js?v=11"></script>
+<script src="../../common/hub.js?v=11"></script>
+<script src="../../common/stamp.js?v=11"></script>
+<script>Hub.render(window.STORIES, { layout: 'list' }); Stamp.place('hongseong');</script>
+</body>
+</html>
