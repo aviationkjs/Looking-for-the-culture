@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ko" data-place="asan">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>아산 · 문화탐방</title>
+<link rel="stylesheet" href="../../common/tour.css?v=10">
+<script src="../../common/pwa.js?v=10"></script>
+</head>
+<body style="--main:#2f5d7a">
+<div class="hub">
+  <header class="hub-head">
+    <a class="btn small back" href="../../index.html">🏠 대문</a>
+    <h1>아산</h1>
+    <p class="lead">온양온천에서 현충사, 맹씨행단, 외암마을까지 차례로 만나요!</p>
+  </header>
+  <section id="stamp"></section>
+  <section class="card mine" id="mine"></section>
+  <main class="items" id="cards"></main>
+</div>
+<p class="toast" id="toast" hidden></p>
+<script src="../../places.js?v=10"></script>
+<script src="stories.js?v=10"></script>
+<script src="../../common/hub.js?v=10"></script>
+<script src="../../common/stamp.js?v=10"></script>
+<script>Hub.render(window.STORIES, { layout: 'list' }); Stamp.place('asan');</script>
+</body>
+</html>

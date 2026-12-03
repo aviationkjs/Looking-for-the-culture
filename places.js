@@ -24,5 +24,9 @@ window.PLACES = [
   { id: 'sadang', name: '사당', sub: '서울 동작구 · 관악구', icon: '🏺', color: '#9a5a2e',
     path: 'places/sadang/index.html', ready: true,
     stories: ['sadang', 'sadang-gama', 'sadang-togi', 'sadang-gwaneum', 'sadang-namtae', 'sadang-haengcha', 'sadang-chat'],
-    geo: [[37.4766, 126.9816, 700], [37.4676, 126.9765, 400], [37.4642, 126.9891, 500], [37.4578, 126.9888, 400]] }
+    geo: [[37.4766, 126.9816, 700], [37.4676, 126.9765, 400], [37.4642, 126.9891, 500], [37.4578, 126.9888, 400]] },
+  { id: 'asan', name: '아산', sub: '충청남도 아산 · 온양온천 · 현충사', icon: '♨️', color: '#2f5d7a',
+    path: 'places/asan/index.html', ready: true,
+    stories: ['asan', 'asan-oncheon', 'asan-hyeonchung', 'asan-chat', 'asan-maeng', 'asan-oeam', 'asan-dolgil'],
+    geo: [[36.8113, 127.0323, 600], [36.7833, 126.9995, 400], [36.7465, 127.0421, 400], [36.7300, 127.0165, 600], [36.8574, 127.0118, 300]] }
 ];

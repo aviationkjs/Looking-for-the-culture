@@ -2,8 +2,24 @@
  * - 인터넷이 되면 항상 새 파일을 먼저 받아 옴 (네트워크 우선) → 올린 수정이 바로 반영
  * - 인터넷이 안 되면 저장해 둔 파일로 열림 (유적지 안에서 신호가 약해도 OK)
  * - 새 장소·이야기를 추가하면 아래 FILES 에 경로를 넣고 VERSION 숫자를 올립니다 */
-const VERSION = 'lftc-v5';
+const VERSION = 'lftc-v6';
 const FILES = [
+  'places/asan/index.html',
+  'places/asan/stories.js',
+  'places/asan/main/data.js',
+  'places/asan/main/index.html',
+  'places/asan/oncheon/data.js',
+  'places/asan/oncheon/index.html',
+  'places/asan/hyeonchung/data.js',
+  'places/asan/hyeonchung/index.html',
+  'places/asan/maeng/data.js',
+  'places/asan/maeng/index.html',
+  'places/asan/oeam/data.js',
+  'places/asan/oeam/index.html',
+  'places/asan/dolgil/game.js',
+  'places/asan/dolgil/index.html',
+  'places/asan/chat/data.js',
+  'places/asan/chat/index.html',
   'common/motion.css',
   'common/motion.js',
   'common/stamp.js',
