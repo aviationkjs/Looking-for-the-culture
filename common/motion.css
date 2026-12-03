@@ -1,0 +1,33 @@
+/* 문화탐방 움직임 더하기 — 쓰는 이야기만 불러옵니다 (README 「8. 움직임 더하기」)
+ * <link rel="stylesheet" href="../../../common/motion.css?v=9"> + <script src="../../../common/motion.js?v=9"></script>
+ *  a-draw : 선이 그려지듯 나타남. path 에 pathLength="1" 을 꼭 적기. --dur(기본 2s)
+ *  a-walk : (--fx,--fy) 만큼 떨어진 곳에서 제자리로 걸어옴. --dur(기본 4s)
+ *  a-zoom : 카메라가 (--ox,--oy) 쪽으로 --zs 배 다가감 (장면 전체를 감싼 <g> 에)
+ *  a-pan  : 카메라가 옆으로 --px 만큼 천천히 지나감
+ *  a-count: 숫자 글자가 아래에서 톡 올라옴
+ *  data-cue="2" : 자막 2번째 줄을 읽을 때 움직임이 시작됨 (--d 는 그때부터 셈)
+ *  data-tap     : 누르면 .tapped 가 붙고, 안쪽 .t-on 들이 움직임 (누를 곳은 반짝 테두리) */
+.a-draw,.a-walk,.a-zoom,.a-pan,.a-count,.t-on{animation-delay:var(--d,0s);animation-fill-mode:both;transform-box:fill-box;transform-origin:center}
+.a-draw{stroke-dasharray:1;stroke-dashoffset:1;animation-name:draw;animation-duration:var(--dur,2s);animation-timing-function:ease-in-out}
+.a-walk{animation-name:walk;animation-duration:var(--dur,4s);animation-timing-function:linear}
+.a-zoom{transform-box:view-box;transform-origin:var(--ox,200px) var(--oy,120px);animation-name:zoom;animation-duration:var(--dur,3s);animation-timing-function:ease-in-out}
+.a-pan{transform-box:view-box;animation-name:pan;animation-duration:var(--dur,6s);animation-timing-function:ease-in-out}
+.a-count{animation-name:count;animation-duration:.6s;animation-timing-function:cubic-bezier(.3,1.4,.6,1)}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes walk{from{transform:translate(var(--fx,-200px),var(--fy,0px))}to{transform:none}}
+@keyframes zoom{from{transform:none}to{transform:scale(var(--zs,1.6))}}
+@keyframes pan{from{transform:none}to{transform:translateX(var(--px,-80px))}}
+@keyframes count{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
+
+/* 자막 줄 맞추기: 차례가 오기 전에는 멈춰서 처음 모습(보통 안 보임)으로 기다림 */
+.art [data-cue]:not(.cue-on),.art [data-cue]:not(.cue-on) *{animation-play-state:paused!important}
+
+/* 눌러 보기 */
+.art [data-tap]{cursor:pointer}
+.art [data-tap]:not(.tapped) .tap-ring{animation:tapring 1.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.art [data-tap].tapped .tap-ring{opacity:0}
+.art [data-tap]:not(.tapped) .t-on{animation-name:none!important;opacity:0}
+.t-on{animation-name:pop;animation-duration:.6s}
+@keyframes tapring{0%,100%{opacity:.25;transform:scale(.9)}50%{opacity:.9;transform:scale(1.08)}}
+.tap-tip{position:absolute;right:8px;top:8px;background:var(--main);color:#fff;font-size:13px;font-weight:800;padding:3px 10px;border-radius:var(--r-full);pointer-events:none}
+.stage .art{position:relative}
