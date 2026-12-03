@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>인사동 · 문화탐방</title>
-<link rel="stylesheet" href="../../common/tour.css?v=8">
-<script src="../../common/pwa.js?v=8"></script>
+<link rel="stylesheet" href="../../common/tour.css?v=9">
+<script src="../../common/pwa.js?v=9"></script>
 </head>
 <body style="--main:#2f6f6a">
 <div class="hub">
@@ -14,12 +14,15 @@
     <h1>인사동</h1>
     <p class="lead">보고 싶은 이야기를 골라요. 인사동에 가면 그곳을 직접 찾아봐요!</p>
   </header>
+  <section id="stamp"></section>
   <section class="card mine" id="mine"></section>
   <main class="items" id="cards"></main>
 </div>
 <p class="toast" id="toast" hidden></p>
-<script src="stories.js?v=8"></script>
-<script src="../../common/hub.js?v=8"></script>
-<script>Hub.render(window.STORIES, { layout: 'list' });</script>
+<script src="../../places.js?v=9"></script>
+<script src="stories.js?v=9"></script>
+<script src="../../common/hub.js?v=9"></script>
+<script src="../../common/stamp.js?v=9"></script>
+<script>Hub.render(window.STORIES, { layout: 'list' }); Stamp.place('insadong');</script>
 </body>
 </html>
